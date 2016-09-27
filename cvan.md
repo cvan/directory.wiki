@@ -1,5 +1,5 @@
 | Name | Company | GitHub username | Twitter username | Homepage |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | Chris Van Wiemeersch | _Mozilla_ | @cvan | @cvanw | https://cvan.io/ |
 | Chris Van Wiemeersch | | @cvan | @cvanw | https://cvan.io/ |
 
